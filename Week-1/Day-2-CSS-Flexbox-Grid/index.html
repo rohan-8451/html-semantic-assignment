@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CSS Layout Learning Hub: Learn CSS Flexbox, CSS Grid, and Responsive Web Design with modern layout techniques.">
+  <title>CSS Layout Learning Hub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Responsive Navigation Bar using CSS Flexbox -->
+  <header class="site-header" id="home">
+    <nav class="navbar container" aria-label="Main Navigation">
+      <a href="#home" class="logo">CSS Layout Learning Hub</a>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-content">
+        <h1 id="hero-heading">Master Modern CSS Layouts</h1>
+        <p class="hero-description">
+          Build flexible navigation bars, structured multi-column grids, and adaptive interfaces
+          that look sharp on every screen size using CSS Flexbox and CSS Grid.
+        </p>
+        <a href="#courses" class="cta-button">Explore Courses</a>
+      </div>
+    </section>
+
+    <!-- Three-Column Educational Cards Section using CSS Grid -->
+    <section class="courses-section" id="courses" aria-labelledby="courses-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="courses-heading">Core Layout Modules</h2>
+          <p>Explore the three foundational pillars of modern responsive web layout.</p>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Card 1: CSS Flexbox -->
+          <article class="card">
+            <div class="card-body">
+              <span class="card-tag">1D Layout</span>
+              <h3>CSS Flexbox</h3>
+              <p>
+                Arrange items cleanly along a single row or column. Ideal for navigation bars,
+                button groups, centered hero content, and equal-height card interiors.
+              </p>
+            </div>
+            <div class="card-footer">
+              <a href="#flexbox-overview" class="card-btn">Read More</a>
+            </div>
+          </article>
+
+          <!-- Card 2: CSS Grid -->
+          <article class="card">
+            <div class="card-body">
+              <span class="card-tag">2D Layout</span>
+              <h3>CSS Grid</h3>
+              <p>
+                Design two-dimensional layouts with rows and columns simultaneously. Perfect
+                for multi-column card galleries, page templates, and dashboard structures.
+              </p>
+            </div>
+            <div class="card-footer">
+              <a href="#grid-overview" class="card-btn">Read More</a>
+            </div>
+          </article>
+
+          <!-- Card 3: Responsive Web Design -->
+          <article class="card">
+            <div class="card-body">
+              <span class="card-tag">Adaptive UI</span>
+              <h3>Responsive Web Design</h3>
+              <p>
+                Use fluid units and CSS media queries to adapt layouts smoothly across desktop,
+                tablet, and mobile viewports without horizontal scrolling.
+              </p>
+            </div>
+            <div class="card-footer">
+              <a href="#rwd-overview" class="card-btn">Read More</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section (Combining Flexbox for layout & anchor targets for Read More links) -->
+    <section class="about-section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="about-heading">About This Learning Hub</h2>
+          <p>How Flexbox and CSS Grid work together in real-world web projects.</p>
+        </div>
+
+        <div class="about-flex">
+          <div class="about-item" id="flexbox-overview">
+            <h3>When to Use Flexbox</h3>
+            <p>
+              Use Flexbox for one-dimensional alignment where items flow in a single direction,
+              such as the navigation bar at the top of this page and the vertical spacing inside each card.
+            </p>
+          </div>
+
+          <div class="about-item" id="grid-overview">
+            <h3>When to Use CSS Grid</h3>
+            <p>
+              Use CSS Grid for two-dimensional page sections where rows and columns need consistent
+              alignment, such as the three-column course grid above.
+            </p>
+          </div>
+
+          <div class="about-item" id="rwd-overview">
+            <h3>Responsive Breakpoints</h3>
+            <p>
+              Media queries adjust the grid from three columns on desktop to two columns on tablet
+              and one column on mobile devices for comfortable reading.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-box">
+        <div>
+          <h2 id="contact-heading">Have Questions About CSS Layouts?</h2>
+          <p>Reach out to our learning support team for practice exercises and layout feedback.</p>
+        </div>
+        <a href="mailto:support@csslayouthub.example" class="cta-button">Contact Us</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer using CSS Flexbox -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p class="copyright">&copy; 2026 CSS Layout Learning Hub. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
