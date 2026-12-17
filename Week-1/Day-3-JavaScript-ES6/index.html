@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JavaScript ES6+ Student Dashboard demonstrating ES5 to ES6+ refactoring, array methods, destructuring, and interactive DOM event listeners.">
+  <title>JavaScript ES6+ Student Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- 1. HEADER -->
+  <header class="dashboard-header">
+    <div class="container">
+      <h1>JavaScript ES6+ Student Dashboard</h1>
+      <p class="header-subtitle">
+        Interactive Student Performance Dashboard built with Vanilla ES6+ JavaScript:
+        refactored syntax, <code>filter()</code>, <code>map()</code>, <code>reduce()</code>,
+        destructuring, and live DOM event listeners.
+      </p>
+    </div>
+  </header>
+
+  <main class="container dashboard-main">
+
+    <!-- 2. SUMMARY CARDS -->
+    <section class="summary-section" aria-labelledby="summary-heading">
+      <h2 id="summary-heading" class="visually-hidden">Dashboard Summary</h2>
+      <div class="summary-grid">
+        <div class="summary-card">
+          <span class="summary-label">Total Students</span>
+          <strong id="total-students" class="summary-value">0</strong>
+          <span id="students-subtext" class="summary-note">Matching current filters</span>
+        </div>
+
+        <div class="summary-card">
+          <span class="summary-label">Average Marks</span>
+          <strong id="average-marks" class="summary-value">0%</strong>
+          <span class="summary-note">Calculated using <code>reduce()</code></span>
+        </div>
+
+        <div class="summary-card">
+          <span class="summary-label">Available Courses</span>
+          <strong id="total-courses" class="summary-value">0</strong>
+          <span class="summary-note">Unique courses in dataset</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SEARCH AND FILTER SECTION -->
+    <section class="controls-section" aria-labelledby="controls-heading">
+      <div class="section-title-row">
+        <h2 id="controls-heading">Search &amp; Filter Students</h2>
+        <div class="quick-actions">
+          <button type="button" id="top-performers-btn" class="btn btn-secondary">
+            Top Scorers (85+)
+          </button>
+          <button type="button" id="reset-filters-btn" class="btn btn-outline">
+            Reset Filters
+          </button>
+        </div>
+      </div>
+
+      <div class="filters-grid">
+        <!-- Search input using 'input' event -->
+        <div class="filter-group">
+          <label for="search-input">Search by Student Name</label>
+          <input
+            type="text"
+            id="search-input"
+            placeholder="e.g., Aarav, Priya, Rohan..."
+            autocomplete="off"
+          >
+        </div>
+
+        <!-- Course dropdown using 'change' event -->
+        <div class="filter-group">
+          <label for="course-filter">Filter by Course</label>
+          <select id="course-filter">
+            <option value="all">All Courses</option>
+          </select>
+        </div>
+
+        <!-- Marks filter dropdown using 'change' event -->
+        <div class="filter-group">
+          <label for="marks-filter">Filter by Marks</label>
+          <select id="marks-filter">
+            <option value="all">All Marks</option>
+            <option value="85-plus">85 and Above (Distinction)</option>
+            <option value="75-plus">75 and Above</option>
+            <option value="60-plus">60 and Above (Pass)</option>
+            <option value="below-60">Below 60 (Needs Support)</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. STUDENT RECORDS -->
+    <section class="records-section" aria-labelledby="records-heading">
+      <div class="section-title-row">
+        <h2 id="records-heading">Student Records</h2>
+        <span id="records-count-badge" class="count-badge">Showing 0 students</span>
+      </div>
+
+      <div id="students-container" class="students-grid">
+        <!-- Populated dynamically by script.js -->
+      </div>
+
+      <p id="empty-state" class="empty-state hidden">
+        No student records match your current search or filter selection. Click "Reset Filters" to view all students.
+      </p>
+    </section>
+
+    <!-- 5. JAVASCRIPT METHODS SECTION -->
+    <section class="methods-section" aria-labelledby="methods-heading">
+      <div class="section-title-row">
+        <h2 id="methods-heading">ES6+ Concepts &amp; Array Methods Demo</h2>
+        <span class="methods-subtitle">Live output generated from the student dataset</span>
+      </div>
+
+      <div id="methods-output" class="methods-grid">
+        <!-- Populated dynamically by script.js -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 6. FOOTER -->
+  <footer class="dashboard-footer">
+    <div class="container">
+      <p>&copy; 2026 JavaScript ES6+ Student Dashboard &bull; Week-1-Cynaris Day 3 Assignment</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
