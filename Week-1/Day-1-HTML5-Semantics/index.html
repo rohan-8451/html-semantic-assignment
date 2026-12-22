@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Character encoding for proper text rendering -->
+  <meta charset="UTF-8">
+
+  <!-- Responsive viewport configuration for mobile and desktop devices -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO meta tags -->
+  <meta name="description" content="HTML5 Semantic Learning Hub: An educational guide to HTML5 semantic elements, ARIA accessibility attributes, and SEO best practices.">
+  <meta name="keywords" content="HTML5, semantic HTML, ARIA, web accessibility, SEO, web development">
+  <meta name="author" content="Week-1-Cynaris Internship Project">
+
+  <title>HTML5 Semantic Learning Hub</title>
+</head>
+<body>
+
+  <!-- Page Header containing the site title and primary navigation -->
+  <header>
+    <h1>HTML5 Semantic Learning Hub</h1>
+    <p>A practical guide to writing meaningful, accessible, and SEO-friendly HTML5 markup.</p>
+
+    <!-- Primary navigation landmark -->
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="#semantic-article">Semantic HTML5 Overview</a></li>
+        <li><a href="#core-elements">Core Semantic Elements</a></li>
+        <li><a href="#accessibility-seo">Accessibility &amp; SEO</a></li>
+        <li><a href="#learning-resources">Learning Resources</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <hr>
+
+  <!-- Main Content Area -->
+  <main id="main-content" tabindex="-1">
+
+    <!-- Primary standalone article explaining HTML5 semantic structure -->
+    <article id="semantic-article" aria-labelledby="article-heading">
+      <header>
+        <h2 id="article-heading">Understanding HTML5 Semantic Elements</h2>
+        <p>
+          Published on <time datetime="2026-12-15">December 15, 2026</time> &bull; Category: Web Foundations
+        </p>
+      </header>
+
+      <p>
+        <strong>Semantic HTML</strong> uses elements whose tag names clearly describe their meaning and purpose
+        both to the browser and to the developer. Instead of relying solely on generic containers such as
+        <code>&lt;div&gt;</code> and <code>&lt;span&gt;</code>, HTML5 provides dedicated structural elements
+        that define the role of each part of a webpage.
+      </p>
+
+      <div role="note" aria-label="Key Concept Note">
+        <p>
+          <strong>Why it matters:</strong> Screen readers, search engine crawlers, and other developers can
+          immediately understand the layout and hierarchy of your page when semantic tags are used properly.
+        </p>
+      </div>
+
+      <!-- Section 1: Core Semantic Elements -->
+      <section id="core-elements" aria-labelledby="core-elements-heading">
+        <h3 id="core-elements-heading">Essential HTML5 Structural Elements</h3>
+        <p>Below are the seven core landmark and structural tags used to organize modern webpages:</p>
+
+        <dl>
+          <dt><code>&lt;header&gt;</code></dt>
+          <dd>Represents introductory content for a page or section, such as a logo, site title, or heading.</dd>
+
+          <dt><code>&lt;nav&gt;</code></dt>
+          <dd>Defines a block of major navigation links, helping users and assistive technologies jump to key areas.</dd>
+
+          <dt><code>&lt;main&gt;</code></dt>
+          <dd>Encloses the unique, central content of the document. There should only be one visible <code>&lt;main&gt;</code> per page.</dd>
+
+          <dt><code>&lt;article&gt;</code></dt>
+          <dd>Represents self-contained, independent content such as a blog post, tutorial, or news story.</dd>
+
+          <dt><code>&lt;section&gt;</code></dt>
+          <dd>Groups related thematic content together, typically starting with its own heading.</dd>
+
+          <dt><code>&lt;aside&gt;</code></dt>
+          <dd>Contains tangential or supplementary content related to the main content, such as sidebars or resource links.</dd>
+
+          <dt><code>&lt;footer&gt;</code></dt>
+          <dd>Holds closing information for a page or section, including copyright notices, author details, and utility links.</dd>
+        </dl>
+      </section>
+
+      <!-- Section 2: Important HTML5 Concepts -->
+      <section id="html5-concepts" aria-labelledby="concepts-heading">
+        <h3 id="concepts-heading">Important HTML5 Concepts</h3>
+
+        <h4>1. Logical Document Outline</h4>
+        <p>
+          Headings should follow a logical hierarchy from <code>&lt;h1&gt;</code> down to <code>&lt;h6&gt;</code>
+          without skipping levels. Each page should generally have one main <code>&lt;h1&gt;</code> that summarizes
+          the page topic.
+        </p>
+
+        <h4>2. Semantic Text and Media Elements</h4>
+        <p>
+          Beyond page layout, HTML5 includes semantic inline and media tags such as <code>&lt;time&gt;</code> for
+          machine-readable dates, <code>&lt;mark&gt;</code> for highlighted text, and
+          <code>&lt;figure&gt;</code> with <code>&lt;figcaption&gt;</code> for captioned diagrams or code snippets.
+        </p>
+
+        <figure aria-labelledby="code-example-caption">
+          <pre><code>&lt;header&gt;...&lt;/header&gt;
+&lt;nav&gt;...&lt;/nav&gt;
+&lt;main&gt;
+  &lt;article&gt;
+    &lt;section&gt;...&lt;/section&gt;
+  &lt;/article&gt;
+  &lt;aside&gt;...&lt;/aside&gt;
+&lt;/main&gt;
+&lt;footer&gt;...&lt;/footer&gt;</code></pre>
+          <figcaption id="code-example-caption">
+            Figure 1: Standard HTML5 semantic document structure.
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- Section 3: Accessibility (ARIA) and SEO -->
+      <section id="accessibility-seo" aria-labelledby="a11y-seo-heading">
+        <h3 id="a11y-seo-heading">Accessibility (ARIA) &amp; SEO Best Practices</h3>
+        <p>
+          Combining semantic HTML5 with <strong>ARIA (Accessible Rich Internet Applications)</strong> attributes
+          and proper SEO metadata ensures your website works well for all users and search engines.
+        </p>
+
+        <ul>
+          <li>
+            <strong>ARIA Labels (<code>aria-label</code>, <code>aria-labelledby</code>):</strong> Provide clear,
+            descriptive names for landmarks such as <code>&lt;nav&gt;</code>, <code>&lt;section&gt;</code>, and
+            <code>&lt;aside&gt;</code> when multiple regions exist on the same page.
+          </li>
+          <li>
+            <strong>ARIA Roles (<code>role</code>):</strong> Clarify the purpose of custom or non-landmark containers
+            (for example, <code>role="note"</code> or <code>role="region"</code>) without overriding native HTML5 semantics.
+          </li>
+          <li>
+            <strong>SEO Meta Tags:</strong> Include <code>&lt;meta charset="UTF-8"&gt;</code>,
+            <code>&lt;meta name="viewport"&gt;</code>, a descriptive <code>&lt;title&gt;</code>, and a clear
+            <code>&lt;meta name="description"&gt;</code> so search engines can index your page accurately.
+          </li>
+        </ul>
+      </section>
+    </article>
+
+    <hr>
+
+    <!-- Supplementary Sidebar Content -->
+    <aside id="learning-resources" aria-label="Additional Learning Resources">
+      <h2>Additional Learning Resources</h2>
+      <p>Use these official references to deepen your understanding of HTML5 and web standards:</p>
+
+      <nav aria-label="External Reference Links">
+        <ul>
+          <li>
+            <a href="https://developer.mozilla.org/en-US/docs/Glossary/Semantics" target="_blank" rel="noopener noreferrer">
+              MDN Web Docs: Semantic HTML
+            </a>
+          </li>
+          <li>
+            <a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">
+              W3C Markup Validation Service
+            </a>
+          </li>
+          <li>
+            <a href="https://www.w3.org/WAI/ARIA/apg/" target="_blank" rel="noopener noreferrer">
+              W3C ARIA Authoring Practices Guide
+            </a>
+          </li>
+          <li>
+            <a href="https://webaim.org/techniques/semanticstructure/" target="_blank" rel="noopener noreferrer">
+              WebAIM: Semantic Structure &amp; Accessibility
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <section aria-labelledby="checklist-heading">
+        <h3 id="checklist-heading">Quick HTML5 Validation Checklist</h3>
+        <ol>
+          <li>Declare <code>&lt;!DOCTYPE html&gt;</code> at the top of the file.</li>
+          <li>Set the document language using <code>lang="en"</code>.</li>
+          <li>Verify all required SEO meta tags are inside <code>&lt;head&gt;</code>.</li>
+          <li>Test the file on the official W3C Validator for zero errors.</li>
+        </ol>
+      </section>
+    </aside>
+
+  </main>
+
+  <hr>
+
+  <!-- Page Footer -->
+  <footer>
+    <p>&copy; 2026 HTML5 Semantic Learning Hub. Built for Week-1-Cynaris Full Stack Internship.</p>
+    <p><a href="#main-content">Skip back to Main Content</a></p>
+  </footer>
+
+</body>
+</html>

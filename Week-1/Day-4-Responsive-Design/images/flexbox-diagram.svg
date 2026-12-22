@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" width="400" height="180" role="img" aria-label="CSS Flexbox one-dimensional row layout diagram">
+  <rect width="400" height="180" rx="12" fill="#eff6ff"/>
+  <rect x="24" y="34" width="352" height="112" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="44" y="58" width="90" height="64" rx="8" fill="#2563eb"/>
+  <rect x="155" y="58" width="90" height="64" rx="8" fill="#3b82f6"/>
+  <rect x="266" y="58" width="90" height="64" rx="8" fill="#60a5fa"/>
+  <text x="89" y="95" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Item 1</text>
+  <text x="200" y="95" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Item 2</text>
+  <text x="311" y="95" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Item 3</text>
+</svg>

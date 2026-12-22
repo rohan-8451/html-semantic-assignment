@@ -1,0 +1,398 @@
+/* =========================================================
+   CSS Layout Learning Hub - Stylesheet
+   Demonstrates CSS Flexbox, CSS Grid, Transitions, and
+   Responsive Web Design without external frameworks.
+   ========================================================= */
+
+/* ---------- CSS Variables ---------- */
+:root {
+  --primary-color: #1d4ed8;
+  --primary-dark: #1e40af;
+  --accent-color: #0ea5e9;
+  --text-dark: #1e293b;
+  --text-muted: #475569;
+  --bg-light: #f8fafc;
+  --bg-white: #ffffff;
+  --border-color: #e2e8f0;
+  --shadow-sm: 0 4px 10px rgba(15, 23, 42, 0.06);
+  --shadow-lg: 0 14px 28px rgba(15, 23, 42, 0.12);
+  --radius: 10px;
+}
+
+/* ---------- Base Reset & Typography ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-dark);
+  background-color: var(--bg-light);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Reusable centered container */
+.container {
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+/* =========================================================
+   1. NAVIGATION BAR (CSS Flexbox)
+   ========================================================= */
+.site-header {
+  background-color: var(--bg-white);
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Flexbox aligns logo on the left and links on the right */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  gap: 1rem;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  transition: color 0.3s ease;
+}
+
+.logo:hover {
+  color: var(--primary-dark);
+}
+
+/* Flexbox arranges navigation links horizontally with consistent spacing */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.nav-links a {
+  font-weight: 500;
+  color: var(--text-dark);
+  padding: 0.35rem 0.5rem;
+  border-radius: 6px;
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+  color: var(--primary-color);
+  background-color: #eff6ff;
+}
+
+/* =========================================================
+   2. HERO SECTION
+   ========================================================= */
+.hero {
+  background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+  color: var(--bg-white);
+  padding: 5rem 0;
+  text-align: center;
+}
+
+/* Flexbox centers hero elements vertically */
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  max-width: 720px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  color: #e2e8f0;
+}
+
+.cta-button {
+  display: inline-block;
+  background-color: var(--bg-white);
+  color: var(--primary-dark);
+  font-weight: 600;
+  padding: 0.8rem 1.75rem;
+  border-radius: 8px;
+  transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cta-button:hover,
+.cta-button:focus-visible {
+  background-color: #dbeafe;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* =========================================================
+   3. CARD SECTION (CSS Grid + Flexbox inside cards)
+   ========================================================= */
+.courses-section {
+  padding: 4.5rem 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.section-header h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.section-header p {
+  color: var(--text-muted);
+}
+
+/* Desktop Layout: Three-column grid */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+/* Each card uses Flexbox vertically so buttons stay aligned at the bottom */
+.card {
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* Hover effect & smooth transition on cards */
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--accent-color);
+}
+
+.card-tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--primary-color);
+  background-color: #eff6ff;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  margin-bottom: 0.85rem;
+}
+
+.card h3 {
+  font-size: 1.35rem;
+  margin-bottom: 0.65rem;
+}
+
+.card p {
+  color: var(--text-muted);
+  font-size: 0.96rem;
+}
+
+.card-btn {
+  display: inline-block;
+  background-color: var(--primary-color);
+  color: var(--bg-white);
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 0.6rem 1.25rem;
+  border-radius: 6px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.card-btn:hover,
+.card-btn:focus-visible {
+  background-color: var(--primary-dark);
+  transform: translateX(4px);
+}
+
+/* =========================================================
+   4. ABOUT & CONTACT SECTIONS (CSS Flexbox)
+   ========================================================= */
+.about-section {
+  background-color: var(--bg-white);
+  padding: 4rem 0;
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.about-flex {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.about-item {
+  flex: 1;
+  background-color: var(--bg-light);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  transition: border-color 0.3s ease;
+}
+
+.about-item:hover {
+  border-color: var(--primary-color);
+}
+
+.about-item h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+  color: var(--primary-dark);
+}
+
+.about-item p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.contact-section {
+  padding: 3.5rem 0;
+}
+
+.contact-box {
+  background-color: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: var(--radius);
+  padding: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.contact-box h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.contact-box p {
+  color: var(--text-muted);
+}
+
+.contact-box .cta-button {
+  background-color: var(--primary-color);
+  color: var(--bg-white);
+  white-space: nowrap;
+}
+
+.contact-box .cta-button:hover,
+.contact-box .cta-button:focus-visible {
+  background-color: var(--primary-dark);
+}
+
+/* =========================================================
+   5. FOOTER (CSS Flexbox)
+   ========================================================= */
+.site-footer {
+  background-color: #0f172a;
+  color: #cbd5e1;
+  padding: 2rem 0;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.footer-links {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.footer-links a {
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover,
+.footer-links a:focus-visible {
+  color: var(--bg-white);
+}
+
+/* =========================================================
+   6. RESPONSIVE BREAKPOINTS
+   ========================================================= */
+
+/* Tablet View: Two-column card layout */
+@media (max-width: 992px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-flex {
+    flex-direction: column;
+  }
+
+  .contact-box {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Mobile View: Single-column card layout & stacked navbar */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem 1.25rem;
+  }
+
+  .hero {
+    padding: 3.5rem 0;
+  }
+
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
