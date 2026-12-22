@@ -1,6 +1,6 @@
 # Week 1 Full Stack Development Internship
 
-This repository contains my completed **Week 1** frontend web development practical assignments, organized cleanly by day inside the `Week-1/` directory while preserving the original Day 1 submission files at the repository root.
+This repository contains my completed **Week 1** frontend web development practical assignments (Days 1–5), organized cleanly by day inside the `Week-1/` directory while preserving the original Day 1 submission files at the repository root.
 
 ## Project Folder Structure
 
@@ -24,14 +24,18 @@ html-semantic-assignment/
     │   ├── styles.css
     │   ├── script.js
     │   └── README.md
-    └── Day-4-Responsive-Design/
-        ├── index.html
-        ├── styles.css
+    ├── Day-4-Responsive-Design/
+    │   ├── index.html
+    │   ├── styles.css
+    │   ├── README.md
+    │   └── images/
+    │       ├── flexbox-diagram.svg
+    │       ├── grid-diagram.svg
+    │       └── responsive-diagram.svg
+    └── Day-5-Git-GitHub/
         ├── README.md
-        └── images/
-            ├── flexbox-diagram.svg
-            ├── grid-diagram.svg
-            └── responsive-diagram.svg
+        ├── git-workflow-demo.md
+        └── merge-conflict-guide.md
 ```
 
 ---
@@ -61,16 +65,21 @@ html-semantic-assignment/
 - Replaced fixed pixel dimensions/typography with relative CSS units (`rem`, `em`, `%`, `vh`, `fr`, `auto`) and fluid `clamp()` typography.
 - Added local responsive SVG diagrams (`max-width: 100%; height: auto;`) and overflow guards to prevent horizontal scrolling.
 
+### Day 5: Git & GitHub Workflow (`Week-1/Day-5-Git-GitHub/`)
+- Documented repository root inspection, remote verification (`origin`), feature branching (`week-1-all-days`), semantic commit messages, Pull Request workflow, and merge conflict resolution (`README.md`, `git-workflow-demo.md`, `merge-conflict-guide.md`).
+- Preserved all original `main` branch history and commits while organizing all five Week 1 deliverables for review via Pull Request.
+
 ---
 
 ## Technologies Used
 - **HTML5** (Semantic markup, ARIA, SEO metadata)
 - **CSS3** (Flexbox, CSS Grid, Transitions, Mobile-First Media Queries, Relative Units, `clamp()`)
 - **JavaScript (ES6+)** (`let`/`const`, Arrow Functions, Template Literals, `filter`/`map`/`reduce`, Destructuring, DOM Events)
-- **Git & GitHub** (Branching, structured commits, Pull Request workflow)
+- **Git & GitHub** (Branching, structured commits, conflict resolution, Pull Request workflow)
 
 ## Learning Outcomes
 - Writing clean, accessible, W3C-valid HTML5 structures.
 - Combining 1D Flexbox alignment with 2D CSS Grid page layouts.
 - Refactoring legacy ES5 JavaScript into maintainable ES6+ code and building dynamic UI components.
 - Designing mobile-first interfaces that scale smoothly from `320px` mobile screens to `1200px+` desktop displays.
+- Managing multi-day internship deliverables cleanly using Git branches, meaningful commits, and GitHub Pull Requests.
